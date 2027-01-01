@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "cocat"
 version = "0.12.0"
-description = "CRDT-based tscat"
+description = "No longer developed, use cocat-rs instead. CRDT-based tscat"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
@@ -17,7 +17,7 @@ keywords = [
 ]
 requires-python = ">=3.10"
 classifiers = [
-  "Development Status :: 4 - Beta",
+  "Development Status :: 7 - Inactive",
   "Intended Audience :: Developers",
   "License :: OSI Approved :: MIT License",
   "Programming Language :: Python",
@@ -75,6 +75,8 @@ cocat = "cocat.cli:app"
 
 [project.urls]
 Homepage = "https://github.com/SciQLop/cocat"
+"Replaced by cocat-rs" = "https://pypi.org/project/cocat-rs/"
+"Moving to cocat-rs" = "https://cocat-rs.readthedocs.io/en/latest/guides/from-python-cocat/"
 
 [tool.uv.build-backend]
 module-name = "cocat"

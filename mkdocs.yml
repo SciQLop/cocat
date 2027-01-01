@@ -2,8 +2,11 @@ site_name: cocat
 site_description: CRDT-based tscat
 repo_url: https://github.com/SciQLop/cocat
 
+exclude_docs: overrides/
+
 theme:
   name: 'material'
+  custom_dir: docs/overrides
   palette:
     - scheme: default
       primary: 'black'

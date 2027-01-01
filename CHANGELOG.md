@@ -1,6 +1,6 @@
 # Version history
 
-## 0.12.0
+## 0.12.0 (never released)
 
 - Back up `users.db` before upgrading.
 - Migrations run automatically, at server start and from the CLI.
@@ -27,6 +27,11 @@
   own attribute columns.
 - A room stops when its last member leaves. Before, it kept running with its file open,
   so a long-running server leaked one open file and one document per session.
+
+## 0.11.1
+
+- CoCat in Python is no longer developed: use [cocat-rs](https://github.com/SciQLop/cocat-rs).
+  Importing `cocat` now says so. Nothing else changed since 0.11.0.
 
 ## 0.11.0
 

@@ -1,3 +1,5 @@
+import warnings
+
 from .api import create_catalogue as create_catalogue
 from .api import create_event as create_event
 from .api import get_catalogue as get_catalogue
@@ -16,3 +18,12 @@ from .votable import export_votable_file as export_votable_file
 from .votable import export_votable_str as export_votable_str
 from .votable import import_votable_file as import_votable_file
 from .votable import import_votable_str as import_votable_str
+
+# FutureWarning, not DeprecationWarning: Python hides the latter from most users.
+warnings.warn(
+    "cocat is no longer developed and cannot connect to a cocat-rs server, which the "
+    "SciQLop server now is. Use cocat-rs instead (pip install cocat-rs): "
+    "https://cocat-rs.readthedocs.io/en/latest/guides/from-python-cocat/",
+    FutureWarning,
+    stacklevel=2,
+)
